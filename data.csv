@@ -1,0 +1,21 @@
+teacher_name,subject,day,time_slot,availability
+Mrudula Surve,SST,Monday,5:30-7:00 PM,Yes
+Priya Nair,English,Monday,5:30-7:00 PM,Yes
+Neha Joshi,Physics,Tuesday,4:00-5:30 PM,Yes
+Sanjay Kulkarni,Biology,Tuesday,5:30-7:00 PM,Yes
+R.B. Singh,Mathematics,Tuesday,5:30-7:00 PM,Yes
+R.B. Singh,Mathematics,Thursday,4:00-5:30 PM,Yes
+Sanjay Kulkarni,Biology,Thursday,4:00-5:30 PM,Yes
+Amit Patil,Chemistry,Thursday,5:30-7:00 PM,Yes
+Neha Joshi,Physics,Thursday,5:30-7:00 PM,No
+Mrudula Surve,SST,Friday,4:00-5:30 PM,Yes
+Neha Joshi,Physics,Friday,4:00-5:30 PM,Yes
+Priya Nair,English,Friday,5:30-7:00 PM,Yes
+R.B. Singh,Mathematics,Saturday,4:00-5:30 PM,Yes
+Mrudula Surve,SST,Saturday,4:00-5:30 PM,Yes
+Neha Joshi,Physics,Saturday,5:30-7:00 PM,Yes
+Amit Patil,Chemistry,Sunday,4:00-5:30 PM,Yes
+Priya Nair,English,Sunday,4:00-5:30 PM,No
+Sanjay Kulkarni,Biology,Sunday,5:30-7:00 PM,Yes
+rb singh,Mathematics,Monday,4:00-5:30 PM,Yes
+rb singh,Mathematics,Monday,5:30-7:00 PM,Yes
